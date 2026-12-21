@@ -1,0 +1,41 @@
+/* Inter, SIL Open Font License 1.1. See fonts/OFL.txt. */
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url("fonts/inter-400.woff2") format("woff2")}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url("fonts/inter-700.woff2") format("woff2")}
+
+*{box-sizing:border-box}
+html{background:#fff;color:#000;font:400 100%/1.6 Inter,sans-serif;scroll-padding-top:24px}
+body{max-width:760px;margin:auto;padding:0 clamp(20px,5vw,36px);overflow-wrap:anywhere}
+header,footer,nav,.brand,.links{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{padding:24px 0}
+header{border-bottom:1px solid #ddd}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.brand{font-size:20px;font-weight:700;gap:10px;text-decoration:none}
+.brand img{border-radius:22%;box-shadow:0 0 0 1px #0001}
+article{padding:48px 0 24px}
+section,footer,.ideas{border-top:1px solid #ddd}
+h1,h2{font-weight:700;line-height:1.26;margin:0 0 10px;text-wrap:pretty}
+h1{font-size:clamp(1.75rem,4vw,2.25rem);text-wrap:balance}
+h2{font-size:1.2rem}
+p{margin:0}
+p+p{margin-top:12px}
+article>h1+p{text-wrap:balance}
+article>p:has(+section){margin-bottom:28px}
+section,.ideas{padding:24px 0}
+.links{justify-content:flex-start;gap:8px 24px}
+nav,footer{font-size:.875rem}
+.languages{position:relative}
+.languages summary{display:flex;align-items:center;gap:9px;min-height:44px;list-style:none;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.languages summary::-webkit-details-marker{display:none}
+.languages summary:after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.languages[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.languages div{position:absolute;z-index:1;right:0;top:100%;width:max-content;max-height:70vh;overflow:auto;background:white;border:1px solid #ddd}
+.languages a{display:block;padding:11px 20px;text-decoration:none}
+.languages a:hover,.languages a:focus-visible{background:#f4f4f4;text-decoration:underline;outline-offset:-3px}
+@media(max-width:480px){
+  header,footer{padding:18px 0}
+  article{padding:32px 0 12px}
+  .brand{font-size:18px;gap:8px}
+  .brand img{width:34px;height:34px}
+  nav{gap:12px}
+}
